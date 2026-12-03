@@ -15,7 +15,7 @@ A lightweight .NET console application that reads a list of full names from a te
 
 1. **Clone or navigate to the project directory:**
    ```bash
-   cd NameSorter
+   cd Name_Sorter
    ```
 
 2. **Prepare the input file:**
@@ -61,9 +61,9 @@ Shelby Nathan Yoder
 
 ## Project Structure
 ```text
-NameSorter/
+Name_Sorter/
 ├── Program.cs                 # Main entry point, file I/O, and PersonName sorting logic
-├── NameSorter.csproj          # .NET project configuration
+├── Name_Sorter.csproj          # .NET project configuration
 ├── unsorted-names-list.txt    # Input file (user-provided)
 ├── sorted-names-list.txt      # Generated output file
 └── README.md                  # Project documentation
